@@ -1,0 +1,46 @@
+body{
+    background-color: rgb(76, 167, 121);
+    color: rgb(29, 20, 20);
+    text-align: center;
+    font-size: 30px;
+    text-align: left;
+
+    
+
+}
+header h2{
+    color: rgb(236, 12, 12);
+
+    
+
+}
+header{
+    text-align: center;
+}
+footer{
+    text-align: left;
+}
+.price{
+    background-color:white;
+    color: red;
+    
+    height: 60px;
+
+
+}
+
+button{
+    background-color: rgb(201, 193, 193);
+    color: rgb(19, 10, 10);
+    height: 30px; 
+    line-height: 20px;
+}
+input{
+    background-color: rgb(245, 238, 238);
+    height:30px ;
+    
+    
+}
+.service{
+    color: blue;
+}
